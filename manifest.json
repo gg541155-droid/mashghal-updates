@@ -1,24 +1,24 @@
 {
   "android": {
-    "versionCode": 6,
-    "versionName": "1.5",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.5/Mashghal-v1.5.apk",
-    "sha256": "2465b6fc6203a977acb8ef2ed67277a42f69f5f4d76f5bcd3ef40861bb5a7fef",
-    "size": 3677482,
-    "notes": "التحديث بقى من جوه البرنامج: فحص تلقائي عند الفتح وتنزيل وتثبيت بضغطة واحدة. شامل نسخة البوكس والوثائقيات وخادم الشاشة."
+    "versionCode": 7,
+    "versionName": "1.6",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6/Mashghal-v1.6.apk",
+    "sha256": "b8f1b08bf246555508a27a030ca27aaadffc0792fe432cb3603993ebcddfdd72",
+    "size": 3702058,
+    "notes": "واجهة سينمائية جديدة: رئيسية بصفوف وهيرو دوّار وكروت بوستر، حسابات محفوظة كتير مع تبديل واختبار واستيراد/تصدير، إخفاء القنوات الميتة وضعيفة الصحة، وإصلاح خطأ يوتيوب 153."
   },
   "windows": {
-    "version": "1.3.1",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.5/Mashghal-Windows-v1.3.1.zip",
-    "sha256": "06d95e11092c02c0783bda51f53e35f52bface1c40f5385ebc546f2d541867f2",
-    "size": 109519572,
-    "notes": "التحديث بقى من جوه البرنامج: تنزيل وتحقق من السلامة وتثبيت تلقائي بعد القفل وإعادة الفتح."
+    "version": "1.3.2",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6/Mashghal-Windows-v1.3.2.zip",
+    "sha256": "4e0836a232b7677b7b97ea647981548968e391218e0e3c7f744727eb7f407d9b",
+    "size": 109523054,
+    "notes": "واجهة سينمائية جديدة: رئيسية بصفوف وهيرو دوّار وكروت بوستر، حسابات محفوظة كتير مع تبديل واختبار واستيراد/تصدير، إخفاء القنوات الميتة وضعيفة الصحة، وإصلاح خطأ يوتيوب 153."
   },
   "vidaa": {
-    "version": "1.6",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.5/vidaa-iptv-v1.6.zip",
-    "sha256": "665bbb9e30352ec6529c2493537b3ff488fea2ae829808e43f79a17a84c73d03",
-    "size": 50563,
-    "notes": "تنبيه تحديث داخل الشاشة. لو شغالة من خادم الموبايل بتتحدث مع تحديث تطبيق الموبايل تلقائيًا."
+    "version": "1.7",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6/vidaa-iptv-v1.7.zip",
+    "sha256": "c37a786b58db970d22a8f94934dc4f6ee5f7f9deab931559ec5a6652673c941b",
+    "size": 54228,
+    "notes": "واجهة سينمائية جديدة: رئيسية بصفوف وهيرو دوّار وكروت بوستر، حسابات محفوظة كتير مع تبديل واختبار واستيراد/تصدير، إخفاء القنوات الميتة وضعيفة الصحة، وإصلاح خطأ يوتيوب 153."
   }
 }
