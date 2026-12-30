@@ -1,0 +1,24 @@
+{
+  "android": {
+    "versionCode": 6,
+    "versionName": "1.5",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.5/Mashghal-v1.5.apk",
+    "sha256": "2465b6fc6203a977acb8ef2ed67277a42f69f5f4d76f5bcd3ef40861bb5a7fef",
+    "size": 3677482,
+    "notes": "التحديث بقى من جوه البرنامج: فحص تلقائي عند الفتح وتنزيل وتثبيت بضغطة واحدة. شامل نسخة البوكس والوثائقيات وخادم الشاشة."
+  },
+  "windows": {
+    "version": "1.3.1",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.5/Mashghal-Windows-v1.3.1.zip",
+    "sha256": "06d95e11092c02c0783bda51f53e35f52bface1c40f5385ebc546f2d541867f2",
+    "size": 109519572,
+    "notes": "التحديث بقى من جوه البرنامج: تنزيل وتحقق من السلامة وتثبيت تلقائي بعد القفل وإعادة الفتح."
+  },
+  "vidaa": {
+    "version": "1.6",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.5/vidaa-iptv-v1.6.zip",
+    "sha256": "665bbb9e30352ec6529c2493537b3ff488fea2ae829808e43f79a17a84c73d03",
+    "size": 50563,
+    "notes": "تنبيه تحديث داخل الشاشة. لو شغالة من خادم الموبايل بتتحدث مع تحديث تطبيق الموبايل تلقائيًا."
+  }
+}
