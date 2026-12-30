@@ -1,11 +1,11 @@
 {
   "android": {
-    "versionCode": 7,
-    "versionName": "1.6",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6/Mashghal-v1.6.apk",
-    "sha256": "b8f1b08bf246555508a27a030ca27aaadffc0792fe432cb3603993ebcddfdd72",
-    "size": 3702058,
-    "notes": "واجهة سينمائية جديدة: رئيسية بصفوف وهيرو دوّار وكروت بوستر، حسابات محفوظة كتير مع تبديل واختبار واستيراد/تصدير، إخفاء القنوات الميتة وضعيفة الصحة، وإصلاح خطأ يوتيوب 153."
+    "versionCode": 8,
+    "versionName": "1.6.1",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6.1/Mashghal-v1.6.1.apk",
+    "sha256": "81784615712d759666b5977435a5496c94ec27e38db22871720efb10e87aead2",
+    "size": 3706154,
+    "notes": "إصلاح عاجل: الشاشة الرئيسية السوداء على الموبايل، أسماء التنقّل السفلي بقت مقروءة (5 أزرار + المزيد)، وحالات تحميل وخطأ واضحة بزر إعادة محاولة."
   },
   "windows": {
     "version": "1.3.2",
