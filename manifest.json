@@ -1,24 +1,24 @@
 {
   "android": {
-    "versionCode": 8,
-    "versionName": "1.6.1",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6.1/Mashghal-v1.6.1.apk",
-    "sha256": "81784615712d759666b5977435a5496c94ec27e38db22871720efb10e87aead2",
-    "size": 3706154,
-    "notes": "إصلاح عاجل: الشاشة الرئيسية السوداء على الموبايل، أسماء التنقّل السفلي بقت مقروءة (5 أزرار + المزيد)، وحالات تحميل وخطأ واضحة بزر إعادة محاولة."
+    "versionCode": 9,
+    "versionName": "1.6.2",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6.2/Mashghal-v1.6.2.apk",
+    "sha256": "bd74c9586650b2c4e6272e98fe381333345207d48c15f4a2baaf1ddfd43ff1bd",
+    "size": 3722538,
+    "notes": "قنوات حسابك بقت لوحدها: محدّد مصدر حسابي/المجانية/الكل بعدّادات واسم الحساب وصف «من حسابي» في الرئيسية، فلاتر محفوظة ولغة عربية افتراضية للمجانية، إصلاح قص عنوان الهيرو، والوثائقيات بتفتح جوه مشغّلنا بشريطنا العلوي."
   },
   "windows": {
-    "version": "1.3.2",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6/Mashghal-Windows-v1.3.2.zip",
-    "sha256": "4e0836a232b7677b7b97ea647981548968e391218e0e3c7f744727eb7f407d9b",
-    "size": 109523054,
-    "notes": "واجهة سينمائية جديدة: رئيسية بصفوف وهيرو دوّار وكروت بوستر، حسابات محفوظة كتير مع تبديل واختبار واستيراد/تصدير، إخفاء القنوات الميتة وضعيفة الصحة، وإصلاح خطأ يوتيوب 153."
+    "version": "1.3.3",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6.2/Mashghal-Windows-v1.3.3.zip",
+    "sha256": "9f7682cbfe1cb575445bfedbd0d286ecf3582ff10a472f561942acc756c81d96",
+    "size": 109526166,
+    "notes": "محدّد مصدر حسابي/المجانية/الكل بعدّادات واسم الحساب، شارة مصدر على كروت الحساب، فلاتر محفوظة، إصلاح قص عنوان الهيرو، ويوتيوب جوه مشغّلنا."
   },
   "vidaa": {
-    "version": "1.7",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6/vidaa-iptv-v1.7.zip",
-    "sha256": "c37a786b58db970d22a8f94934dc4f6ee5f7f9deab931559ec5a6652673c941b",
-    "size": 54228,
-    "notes": "واجهة سينمائية جديدة: رئيسية بصفوف وهيرو دوّار وكروت بوستر، حسابات محفوظة كتير مع تبديل واختبار واستيراد/تصدير، إخفاء القنوات الميتة وضعيفة الصحة، وإصلاح خطأ يوتيوب 153."
+    "version": "1.8",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6.2/vidaa-iptv-v1.8.zip",
+    "sha256": "ea969ac7342e9db3b0659c81de73edf34c8420d063308bb083423342b564f867",
+    "size": 57254,
+    "notes": "محدّد مصدر حسابي/المجانية/الكل بعدّادات واسم الحساب، شارة مصدر، فلاتر محفوظة، إصلاح قص عنوان الهيرو، ويوتيوب جوه مشغّلنا."
   }
 }
