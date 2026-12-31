@@ -1,24 +1,24 @@
 {
   "android": {
-    "versionCode": 10,
-    "versionName": "1.7",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.7/Mashghal-v1.7.apk",
-    "sha256": "849630f0b5a36f0f183aa4fabee5bd1d591dd40a0622488542700b1fa941225f",
+    "versionCode": 11,
+    "versionName": "1.7.1",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.7.1/Mashghal-v1.7.1.apk",
+    "sha256": "c93303452abcaaa6e5aeb9392febbc43d87c764370b7c8848170a59a24be3343",
     "size": 3763498,
-    "notes": "تجربة خادم كاملة: صفحة تفاصيل للأفلام والمسلسلات (قصة/تقييم/طاقم/مواسم وحلقات)، شريط تقدم ±10 ثواني واستكمال من مكان ما وقفت، حالة الحساب والانتهاء والاتصالات على كارت الحساب مع تنبيه قبل الانتهاء، دليل البرامج بيتحمّل في الخلفية مع شريط تقدم البرنامج الحالي، قائمة قنوات جوه المشغّل (OK/Menu) ورجوع للقناة السابقة وأرقام قنوات السيرفر، شريط تصنيفات جانبي/أفقي وترتيب عرض، والرئيسية تبدأ بصفوف حسابك قبل المجانية."
+    "notes": "فصل صارم داخل حسابي: المباشر وحده والأفلام وحدها والمسلسلات وحدها بتصنيفات كل قسم، حتى لو قائمة حسابك M3U مخلوطة. والبرنامج بيفتح على حسابك دايمًا."
   },
   "windows": {
-    "version": "1.3.3",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6.2/Mashghal-Windows-v1.3.3.zip",
-    "sha256": "9f7682cbfe1cb575445bfedbd0d286ecf3582ff10a472f561942acc756c81d96",
-    "size": 109526166,
-    "notes": "محدّد مصدر حسابي/المجانية/الكل بعدّادات واسم الحساب، شارة مصدر على كروت الحساب، فلاتر محفوظة، إصلاح قص عنوان الهيرو، ويوتيوب جوه مشغّلنا."
+    "version": "1.4.0",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.7.1/Mashghal-Windows-v1.4.0.zip",
+    "sha256": "8b0029b83d40fe583c94a38b04368c1aa66b66f8f23febb9e2fc763844d73b19",
+    "size": 109530542,
+    "notes": "بيفتح على حسابك دايمًا، وفصل صارم مباشر/أفلام/مسلسلات داخل حسابي بتصنيفات السيرفر أولًا، حالة الحساب والانتهاء، الآن/التالي، صفحة تفاصيل، أكمل المشاهدة واستكمال، وقائمة قنوات جوه المشغّل (L) وتنقل بالأسهم."
   },
   "vidaa": {
-    "version": "1.8",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.6.2/vidaa-iptv-v1.8.zip",
-    "sha256": "ea969ac7342e9db3b0659c81de73edf34c8420d063308bb083423342b564f867",
-    "size": 57254,
-    "notes": "محدّد مصدر حسابي/المجانية/الكل بعدّادات واسم الحساب، شارة مصدر، فلاتر محفوظة، إصلاح قص عنوان الهيرو، ويوتيوب جوه مشغّلنا."
+    "version": "1.9",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v1.7.1/vidaa-iptv-v1.9.zip",
+    "sha256": "cb4e08b91b8fb1db6b98964f94f47e9d15fb1ab20ff88bb8dae650515590055d",
+    "size": 57585,
+    "notes": "فصل صارم مباشر/أفلام/مسلسلات داخل حسابي والفتح على حسابك دايمًا."
   }
 }
