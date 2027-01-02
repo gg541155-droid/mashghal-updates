@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 29,
-    "versionName": "2.2.15",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.15.apk",
+    "versionCode": 30,
+    "versionName": "2.2.16",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.16.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.15.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.15/Ofuq-v2.2.15.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.16.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.16/Ofuq-v2.2.16.apk"
     ],
-    "sha256": "b543527b425fe9c603c1e58f4f1f4dbed36914bcf33d6fe27573de0c8d7d66f7",
+    "sha256": "2c75b764579155c5b2aa3967e6402a54fe390bd3cd45300a1841a0a6cd030145",
     "size": 12321166,
-    "notes": "أفق 2.2.15 — تجربة رأي كلود في سقف 480: مشغّل ملء شاشة عادي من غير تكبير/تصغير، تسريع عتاد، Referer صحيح باسم التطبيق، وهوية Android TV تجريبية مع رجوع تلقائي للهوية الافتراضية لو التشغيل وقف. تشخيص الجودة بيبين إصدار Chromium ودعم AVC/VP9، والجودة الفعلية موسومة تقدير. زر YouTube زي ما هو."
+    "notes": "أفق 2.2.16 — إصلاح طارئ: هوية Android TV التجريبية في 2.2.15 سوّدت الشاشة على متصفح الرسيفر القديم (Chromium 51)، فرجعنا للهوية الافتراضية نهائيًا واتلغت التجربة. المشغّل ملء شاشة عادي مع تسريع عتاد وReferer صحيح زي ما هو. ومراقب وقوف جديد: لو الفيديو ما تقدمش فعليًا خلال 10 ثواني تظهر رسالة «جاري الرجوع للوضع الشغال» ويعيد التحميل بنفس مكانك، مفيش شاشة سودا صامتة. زر YouTube زي ما هو."
   },
   "windows": {
     "version": "2.2.4",
