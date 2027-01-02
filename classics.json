@@ -136,6 +136,87 @@
    "durationSec": 6272,
    "synopsis": "فيلم ليني ريفنشتال الدعائي لمؤتمر الحزب النازي 1934. يعرض كوثيقة تاريخية لفهم الدعاية، لا تمجيدًا لها.",
    "licence": "Historical propaganda document; archive.org copy CC BY-NC-ND"
+  },
+  {
+   "id": "battleofsanpietro_201512",
+   "title": "The Battle of San Pietro",
+   "year": 1945,
+   "quality": "360p",
+   "durationSec": 1954,
+   "synopsis": "فيلم جون هيوستن الرسمي عن معركة سان بيترو في إيطاليا.",
+   "licence": "Public domain (US government film, 1945)"
+  },
+  {
+   "id": "26144ReportFromAleutiants",
+   "title": "Report from the Aleutians",
+   "year": 1943,
+   "quality": "360p",
+   "durationSec": 2641,
+   "synopsis": "فيلم جون هيوستن عن جبهة ألاسكا وجزر ألوشيان في الحرب العالمية الثانية.",
+   "licence": "Public domain (US government film, 1943)"
+  },
+  {
+   "id": "111-OF-51",
+   "title": "The Negro Soldier",
+   "year": 1944,
+   "quality": "720p",
+   "durationSec": 2422,
+   "synopsis": "فيلم الجيش الأمريكي الرسمي عن إسهام الجنود السود في الحرب العالمية الثانية، من مجموعة الأرشيف الوطني.",
+   "licence": "Public domain (US government film, NARA/FedFlix)"
+  },
+  {
+   "id": "thunderbolt-1947",
+   "title": "Thunderbolt",
+   "year": 1947,
+   "quality": "368p",
+   "durationSec": 2678,
+   "synopsis": "فيلم ويليام وايلر وجون ستورجز عن طياري P-47 في إيطاليا.",
+   "licence": "Public domain mark (archive.org)"
+  },
+  {
+   "id": "79074TheRiver",
+   "title": "The River",
+   "year": 1938,
+   "quality": "360p",
+   "durationSec": 1846,
+   "synopsis": "كلاسيكية باري لورنتز عن نهر المسيسيبي والفيضانات ومشاريع وادي تينيسي.",
+   "licence": "Public domain (US government film, 1938)"
+  },
+  {
+   "id": "desert-victory-1943",
+   "title": "Desert Victory",
+   "year": 1943,
+   "quality": "352p",
+   "durationSec": 4230,
+   "synopsis": "الفيلم البريطاني الرسمي عن معركة العلمين وحملة شمال أفريقيا.",
+   "licence": "Public domain mark (archive.org)"
+  },
+  {
+   "id": "gov.archives.arc.38651",
+   "title": "Listen to Britain",
+   "year": 1942,
+   "quality": "240p",
+   "durationSec": 1177,
+   "synopsis": "كلاسيكية همفري جينينغز: بريطانيا تحت القصف بدون تعليق، من الأرشيف الوطني الأمريكي.",
+   "licence": "Public domain (NARA/FedFlix)"
+  },
+  {
+   "id": "the-fighting-lady-1944",
+   "title": "The Fighting Lady",
+   "year": 1944,
+   "quality": "480p",
+   "durationSec": 3696,
+   "synopsis": "فيلم البحرية الأمريكية الملون عن حاملة طائرات في المحيط الهادئ.",
+   "licence": "Public domain (US government film, 1944)"
+  },
+  {
+   "id": "xd-13934-grass-feature-version-mos-vwr",
+   "title": "Grass: A Nation’s Battle for Life",
+   "year": 1925,
+   "quality": "480p",
+   "durationSec": 3480,
+   "synopsis": "هجرة قبيلة بختياري في فارس، من أوائل الوثائقيات الإثنوغرافية.",
+   "licence": "Public domain (1925, pre-1929)"
   }
  ]
 }

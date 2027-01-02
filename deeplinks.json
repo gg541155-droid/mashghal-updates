@@ -1,0 +1,48 @@
+{
+ "collection": "منصات رسمية — روابط خارجية",
+ "note": "Deep links only, NOT counted in playable catalogue total. Verified live 2027-01-02.",
+ "items": [
+  {
+   "name": "الجزيرة 360",
+   "url": "https://www.aljazeera360.com/",
+   "kind": "منصة عربية رسمية",
+   "note": "HTTP 200 live; Arabic documentary platform, external playback"
+  },
+  {
+   "name": "الشرق",
+   "url": "https://asharq.com/",
+   "kind": "منصة عربية رسمية",
+   "note": "asharq.com/documentary 404 live; root 200. Asharq Documentary already in catalogue via official YouTube (23 items >=720)"
+  },
+  {
+   "name": "شاهد",
+   "url": "https://shahid.mbc.net/ar",
+   "kind": "منصة عربية (مجاني/مدفوع)",
+   "note": "HTTP 200 live; documentary availability per-title unverified, deep-link only"
+  },
+  {
+   "name": "NASA+",
+   "url": "https://plus.nasa.gov/",
+   "kind": "رسمي مجاني",
+   "note": "HTTP 200; NASA already in catalogue via YouTube (7 items); NASA+ series deep-link"
+  },
+  {
+   "name": "NFB Canada",
+   "url": "https://www.nfb.ca/",
+   "kind": "رسمي، قيود جغرافية/غير تجارية",
+   "note": "HTTP 200; licence non-commercial + some Canada-only, so no ingestion; NFB official YouTube already in catalogue (161 items >=720)"
+  },
+  {
+   "name": "Library of Congress",
+   "url": "https://www.loc.gov/film-and-videos/",
+   "kind": "أرشيف عام",
+   "note": "JSON API 200; rights vary per item, ingest only PD-verified titles into classics"
+  },
+  {
+   "name": "NARA Catalogue",
+   "url": "https://catalog.archives.gov/",
+   "kind": "أرشيف عام",
+   "note": "API 200; US gov films PD, ingest verified titles into classics (Negro Soldier, Listen to Britain added)"
+  }
+ ]
+}
