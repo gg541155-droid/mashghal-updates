@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 26,
-    "versionName": "2.2.12",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.12.apk",
+    "versionCode": 27,
+    "versionName": "2.2.13",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.13.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.12.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.12/Ofuq-v2.2.12.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.13.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.13/Ofuq-v2.2.13.apk"
     ],
-    "sha256": "43583322b42620e9c229073e3600d345b4144ca4191737c827178e0102949444",
+    "sha256": "02002560b88ea77242dcdf25126b45ca83e75b6d6460601df5fabaf95069f751",
     "size": 12321166,
-    "notes": "أفق 2.2.12 — المشغّل الكبير 1920x1080 من أول لحظة (التكبير بعد بدء التشغيل ما رفعش الجودة)، مصغر بصريًا على الشاشة بهوية المتصفح الافتراضية، ورجوع تلقائي للوضع الشغال لو مفيش تقدم خلال 18 ثانية. تشخيص Quality: Mode وiframe وrect وسرعة شبكة مقاسة فعليًا."
+    "notes": "أفق 2.2.13 — زر YouTube في شريط المشغّل يفتح تطبيق يوتيوب الرسمي عند نفس اللحظة بجودته الكاملة، والرجوع لأفق بمكان محفوظ. محاولة جودة جديدة بمقياس WebView (initialScale 62) بدل التحويل البصري اللي كان بيخلي rect المشغّل 1186x667 قدام يوتيوب، مع رجوع تلقائي لو مفيش تقدم. قياس سرعة الشبكة من مصدر موثوق بدل اللي فشل."
   },
   "windows": {
     "version": "2.2.4",
