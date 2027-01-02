@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 31,
-    "versionName": "2.2.17",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.17.apk",
+    "versionCode": 32,
+    "versionName": "2.2.18",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.18.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.17.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.17/Ofuq-v2.2.17.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.18.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.18/Ofuq-v2.2.18.apk"
     ],
-    "sha256": "647f9a0423e88117a5348671c90658284e0ec5e671d8548be89d2f24cab19c9f",
+    "sha256": "517591e61f7a97775040c4c660b212ecb7a54571611457832a2588e99ec35c65",
     "size": 12325262,
-    "notes": "أفق 2.2.17 — اعتماد حل كلود: زر «تشغيل بجودة عالية YouTube» بقى الأساسي على الرسيفر في شريط المشغّل (أول تركيز) وفي صفحة الفيلم، وبيفتح تطبيق يوتيوب الرسمي عند مكانك المحفوظ، والتشغيل الداخلي بالمشغّل المضمّن خيار تاني. مفيش وعد برقم جودة على الزر لأن تطبيق يوتيوب هو اللي بيحددها. الرجوع لأفق بيرجع التركيز لمكانه والمفضلة وأكمل المشاهدة زي ما هي."
+    "notes": "أفق 2.2.18 — تشغيل واحد سلس على الرسيفر: دوسة واحدة على أي كارت أو «تشغيل» في صفحة الفيلم أو أكمل المشاهدة بتفتح الفيلم ملء الشاشة بجودة عالية عند مكانك المحفوظ، من غير خطوة مشغّل داخلي، وBack بيرجعك لأفق نفس المكان والتركيز مع سؤال أكمل المشاهدة. التفاصيل من «ⓘ التفاصيل» على الكارت. المشغّل الداخلي بالضغط المطوّل على أي فيلم أو من الإعدادات «المشغّل الداخلي» ويبقى الافتراضي. الكلاسيكيات الملكية العامة بتشتغل داخلي دايمًا. المفضلة وأكمل المشاهدة والمزامنة بتتحدث قبل التشغيل."
   },
   "windows": {
     "version": "2.2.4",
