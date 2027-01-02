@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 25,
-    "versionName": "2.2.11",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.11.apk",
+    "versionCode": 26,
+    "versionName": "2.2.12",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.12.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.11.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.11/Ofuq-v2.2.11.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.12.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.12/Ofuq-v2.2.12.apk"
     ],
-    "sha256": "7b7e022d8addf2d46bd5700cdd311665396d81ad3401d076a8345780d5f28526",
+    "sha256": "43583322b42620e9c229073e3600d345b4144ca4191737c827178e0102949444",
     "size": 12321166,
-    "notes": "أفق 2.2.11 — إصلاح طارئ للتهنيج (isn't responding) على الرسيفر: صفوف الرئيسية بتتبني تدريجيًا، إعادة الرسم المتزامنة اتجمعت في مرة واحدة، تحليل الكتالوج والشهادات والمزامنة بره خيط الواجهة، وكروت أقل في الصف. إصلاح الجودة: المشغّل الكبير 1920x1080 بيشتغل بإشارة تقدم الفيديو نفسها (مقاس المشغّل على الجهاز 1280x667 كان بيقفل الجودة عند 480)، وقائمة Quality بتعرض الجودات حتى لو المشغّل ما بلّغش بيها. تشخيص أداء في الإعدادات."
+    "notes": "أفق 2.2.12 — المشغّل الكبير 1920x1080 من أول لحظة (التكبير بعد بدء التشغيل ما رفعش الجودة)، مصغر بصريًا على الشاشة بهوية المتصفح الافتراضية، ورجوع تلقائي للوضع الشغال لو مفيش تقدم خلال 18 ثانية. تشخيص Quality: Mode وiframe وrect وسرعة شبكة مقاسة فعليًا."
   },
   "windows": {
     "version": "2.2.4",
