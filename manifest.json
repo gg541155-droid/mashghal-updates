@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 21,
-    "versionName": "2.2.7",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.7.apk",
+    "versionCode": 22,
+    "versionName": "2.2.8",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.8.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.7.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.7/Ofuq-v2.2.7.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.8.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.8/Ofuq-v2.2.8.apk"
     ],
-    "sha256": "1ba44ab445cea62b1bfd4d06e97caed26c38644c1b35adac137cd205ee1ac4c9",
-    "size": 12308878,
-    "notes": "أفق 2.2.7 — شيل الهيدر وبانر وثائقي مميز من التلفزيون والصفوف من أول الشاشة. قائمة Quality زي يوتيوب بكل الجودات واختيارك اليدوي يثبت، وشريط التحكم بيختفي بعد 12 ثانية. زر CC بقائمة ترجمة عربية رسمية/آلية وإنجليزي وإيقاف وحجم ترجمة. إصلاح فحص التحديث من المرايا القديمة وثبات التركيز في الإعدادات. صف كلاسيكيات ملكية عامة: Why We Fight وMemphis Belle وNanook وغيرها بجودتها الصادقة."
+    "sha256": "e6462ed056264c1713625afa3dcab785fc89fd485da2c35ce663163fd0007621",
+    "size": 12312974,
+    "notes": "أفق 2.2.8 — إصلاح ثبات الجودة على 480p في كل الفيديوهات: المشغّل كان بيظهر ليوتيوب بحجم صغير بسبب كثافة شاشة الرسيفر فبيحده بـ480. دلوقتي حجم المشغّل ثابت Full HD، واختيار الجودة اليدوي بيتحفظ ويتطلب بإعادة تحميل بنفس مكانك، وقائمة Quality فيها تشخيص: الجودة الفعلية والمتاحة وحجم المشغّل والشبكة."
   },
   "windows": {
     "version": "2.2.4",
