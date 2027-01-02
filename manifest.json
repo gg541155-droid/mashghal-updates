@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 30,
-    "versionName": "2.2.16",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.16.apk",
+    "versionCode": 31,
+    "versionName": "2.2.17",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.17.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.16.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.16/Ofuq-v2.2.16.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.17.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.17/Ofuq-v2.2.17.apk"
     ],
-    "sha256": "2c75b764579155c5b2aa3967e6402a54fe390bd3cd45300a1841a0a6cd030145",
-    "size": 12321166,
-    "notes": "أفق 2.2.16 — إصلاح طارئ: هوية Android TV التجريبية في 2.2.15 سوّدت الشاشة على متصفح الرسيفر القديم (Chromium 51)، فرجعنا للهوية الافتراضية نهائيًا واتلغت التجربة. المشغّل ملء شاشة عادي مع تسريع عتاد وReferer صحيح زي ما هو. ومراقب وقوف جديد: لو الفيديو ما تقدمش فعليًا خلال 10 ثواني تظهر رسالة «جاري الرجوع للوضع الشغال» ويعيد التحميل بنفس مكانك، مفيش شاشة سودا صامتة. زر YouTube زي ما هو."
+    "sha256": "647f9a0423e88117a5348671c90658284e0ec5e671d8548be89d2f24cab19c9f",
+    "size": 12325262,
+    "notes": "أفق 2.2.17 — اعتماد حل كلود: زر «تشغيل بجودة عالية YouTube» بقى الأساسي على الرسيفر في شريط المشغّل (أول تركيز) وفي صفحة الفيلم، وبيفتح تطبيق يوتيوب الرسمي عند مكانك المحفوظ، والتشغيل الداخلي بالمشغّل المضمّن خيار تاني. مفيش وعد برقم جودة على الزر لأن تطبيق يوتيوب هو اللي بيحددها. الرجوع لأفق بيرجع التركيز لمكانه والمفضلة وأكمل المشاهدة زي ما هي."
   },
   "windows": {
     "version": "2.2.4",
