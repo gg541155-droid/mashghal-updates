@@ -1,0 +1,141 @@
+{
+ "collection": "كلاسيكيات ملكية عامة",
+ "note": "Curated public-domain classics; SD where only SD exists, honestly badged. Exempt from >=720 gate by owner order 2027-01-02; main catalogue gate unchanged.",
+ "items": [
+  {
+   "id": "wwf_prelude_to_war",
+   "title": "Why We Fight: Prelude to War",
+   "year": 1942,
+   "quality": "540p",
+   "durationSec": 3140,
+   "synopsis": "الحلقة الأولى من سلسلة فرانك كابرا الرسمية: صعود الفاشية وأسباب دخول أمريكا الحرب العالمية الثانية.",
+   "licence": "Public domain (US government film; archive.org PD mark)"
+  },
+  {
+   "id": "wwf_the_nazis_strike",
+   "title": "Why We Fight: The Nazis Strike",
+   "year": 1943,
+   "quality": "540p",
+   "durationSec": 2438,
+   "synopsis": "غزو بولندا وفرنسا في سلسلة كابرا الرسمية.",
+   "licence": "Public domain (US government film; archive.org PD mark)"
+  },
+  {
+   "id": "wwf_divide_and_conquer",
+   "title": "Why We Fight: Divide and Conquer",
+   "year": 1943,
+   "quality": "540p",
+   "durationSec": 3384,
+   "synopsis": "سقوط فرنسا وهولندا وبلجيكا أمام ألمانيا النازية.",
+   "licence": "Public domain (US government film)"
+  },
+  {
+   "id": "wwf_the_battle_of_britain",
+   "title": "Why We Fight: The Battle of Britain",
+   "year": 1943,
+   "quality": "540p",
+   "durationSec": 3130,
+   "synopsis": "معركة بريطانيا الجوية وصمود لندن تحت القصف.",
+   "licence": "Public domain (US government film; archive.org PD mark)"
+  },
+  {
+   "id": "wwf_the_battle_of_russia_pt1",
+   "title": "Why We Fight: The Battle of Russia — Part 1",
+   "year": 1943,
+   "quality": "540p",
+   "durationSec": 2100,
+   "synopsis": "الغزو الألماني للاتحاد السوفيتي ومعركة موسكو.",
+   "licence": "Public domain (US government film; archive.org PD mark)"
+  },
+  {
+   "id": "wwf_the_battle_of_china",
+   "title": "Why We Fight: The Battle of China",
+   "year": 1943,
+   "quality": "540p",
+   "durationSec": 3731,
+   "synopsis": "الحرب الصينية اليابانية وصمود الصين.",
+   "licence": "Public domain (US government film; archive.org PD mark)"
+  },
+  {
+   "id": "wwf_war_comes_to_america",
+   "title": "Why We Fight: War Comes to America",
+   "year": 1945,
+   "quality": "540p",
+   "durationSec": 3918,
+   "synopsis": "بيرل هاربر ودخول أمريكا الحرب، خاتمة سلسلة كابرا.",
+   "licence": "Public domain (US government film; archive.org PD mark)"
+  },
+  {
+   "id": "the-memphis-belle-a-story-of-a-flying-fortress-1944",
+   "title": "The Memphis Belle: A Story of a Flying Fortress",
+   "year": 1944,
+   "quality": "416p",
+   "durationSec": 2490,
+   "synopsis": "فيلم ويليام وايلر الملون عن طاقم قاذفة B-17 في مهمات فوق أوروبا.",
+   "licence": "Public domain (US government film; archive.org PD mark)"
+  },
+  {
+   "id": "nazi_concentration_camps",
+   "title": "Nazi Concentration Camps",
+   "year": 1945,
+   "quality": "480p",
+   "durationSec": 3556,
+   "synopsis": "توثيق رسمي أمريكي لتحرير معسكرات الاعتقال النازية. مشاهد قاسية.",
+   "licence": "Public domain (US government film; archive.org PD mark)"
+  },
+  {
+   "id": "let-there-be-light-use-this-version",
+   "title": "Let There Be Light",
+   "year": 1946,
+   "quality": "240p",
+   "durationSec": 3477,
+   "synopsis": "فيلم جون هيوستن عن جنود مصابين نفسيًا بعد الحرب، منعته الحكومة الأمريكية سنين.",
+   "licence": "Public domain (US government film, 1946)"
+  },
+  {
+   "id": "nanookOfTheNorth1922",
+   "title": "Nanook of the North",
+   "year": 1922,
+   "quality": "240p",
+   "durationSec": 4677,
+   "synopsis": "أشهر وثائقي مبكر: حياة صياد من الإنويت في القطب الشمالي.",
+   "licence": "Public domain (1922, pre-1929)"
+  },
+  {
+   "id": "ChelovekskinoapparatomManWithAMovieCamera",
+   "title": "Man with a Movie Camera",
+   "year": 1929,
+   "quality": "240p",
+   "durationSec": 4009,
+   "synopsis": "تحفة دزيغا فيرتوف: يوم في مدينة سوفيتية بعدسة الكاميرا.",
+   "licence": "Public domain (archive.org PD mark)"
+  },
+  {
+   "id": "night-mail-1936",
+   "title": "Night Mail",
+   "year": 1936,
+   "quality": "480p",
+   "durationSec": 1403,
+   "synopsis": "كلاسيكية وحدة أفلام البريد البريطانية: قطار البريد الليلي من لندن لاسكتلندا.",
+   "licence": "Public domain mark on archive.org"
+  },
+  {
+   "id": "plow_that_broke_the_plains",
+   "title": "The Plow That Broke the Plains",
+   "year": 1936,
+   "quality": "480p",
+   "durationSec": 1526,
+   "synopsis": "وثائقي باري لورنتز عن عاصفة الغبار والكساد في السهول الأمريكية.",
+   "licence": "Public domain (US government film; Prelinger)"
+  },
+  {
+   "id": "TriumphOfTheWillHQ",
+   "title": "Triumph of the Will — دعاية نازية (وثيقة تاريخية)",
+   "year": 1935,
+   "quality": "360p",
+   "durationSec": 6272,
+   "synopsis": "فيلم ليني ريفنشتال الدعائي لمؤتمر الحزب النازي 1934. يعرض كوثيقة تاريخية لفهم الدعاية، لا تمجيدًا لها.",
+   "licence": "Historical propaganda document; archive.org copy CC BY-NC-ND"
+  }
+ ]
+}

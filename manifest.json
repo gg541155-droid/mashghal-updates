@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 20,
-    "versionName": "2.2.6",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.6.apk",
+    "versionCode": 21,
+    "versionName": "2.2.7",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.7.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.6.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.6/Ofuq-v2.2.6.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.7.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.7/Ofuq-v2.2.7.apk"
     ],
-    "sha256": "7be5ac189f58678b5d6e5f552da97931cd20ed32718464a84ef27bf8e23c5291",
-    "size": 12300686,
-    "notes": "أفق 2.2.6 — إصلاح مزامنة الرسيفر: محرك اتصال آمن حديث مضمّن (Conscrypt) عشان أندرويد 7 يكمل مصافحة خادم المزامنة. شيل الشريط العلوي من واجهة التلفزيون والبحث بقى في القائمة الجانبية. مشغّل: شريط تحكم إنجليزي من الشمال لليمين بيختفي بعد 5 ثواني، شريط تقدم ومدة شغالين، وزر الجودة بيعرض الجودة الفعلية الشغالة وبيطلب أعلى جودة متاحة للشاشة."
+    "sha256": "1ba44ab445cea62b1bfd4d06e97caed26c38644c1b35adac137cd205ee1ac4c9",
+    "size": 12308878,
+    "notes": "أفق 2.2.7 — شيل الهيدر وبانر وثائقي مميز من التلفزيون والصفوف من أول الشاشة. قائمة Quality زي يوتيوب بكل الجودات واختيارك اليدوي يثبت، وشريط التحكم بيختفي بعد 12 ثانية. زر CC بقائمة ترجمة عربية رسمية/آلية وإنجليزي وإيقاف وحجم ترجمة. إصلاح فحص التحديث من المرايا القديمة وثبات التركيز في الإعدادات. صف كلاسيكيات ملكية عامة: Why We Fight وMemphis Belle وNanook وغيرها بجودتها الصادقة."
   },
   "windows": {
     "version": "2.2.4",
