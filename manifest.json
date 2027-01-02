@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 24,
-    "versionName": "2.2.10",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.10.apk",
+    "versionCode": 25,
+    "versionName": "2.2.11",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.11.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.10.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.10/Ofuq-v2.2.10.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.11.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.11/Ofuq-v2.2.11.apk"
     ],
-    "sha256": "9fed929fb85a7b8a28c2a60776cf28a52f3cb00ff48e91cfcf6c11b003633dd6",
-    "size": 12312974,
-    "notes": "أفق 2.2.10 — رفع جودة آمن: الفيديو يبدأ بالطريقة الشغالة، وبعد ما يشتغل المشغّل بيكبر قدام يوتيوب لـ1920x1080 متصغر على الشاشة عشان يكسر سقف 480، من غير تغيير هوية المتصفح. لو التشغيل وقف بيرجع تلقائيًا للوضع الشغال ومبيكررش المحاولة. تخفيف البرنامج على الرسيفر: كروت أقل في الصف وصور بحجم الكارت وكاش لقوائم الرئيسية. صف «4K — أعلى جودة» في الرئيسية (جودة 2160 مثبتة، العربي أولًا)."
+    "sha256": "7b7e022d8addf2d46bd5700cdd311665396d81ad3401d076a8345780d5f28526",
+    "size": 12321166,
+    "notes": "أفق 2.2.11 — إصلاح طارئ للتهنيج (isn't responding) على الرسيفر: صفوف الرئيسية بتتبني تدريجيًا، إعادة الرسم المتزامنة اتجمعت في مرة واحدة، تحليل الكتالوج والشهادات والمزامنة بره خيط الواجهة، وكروت أقل في الصف. إصلاح الجودة: المشغّل الكبير 1920x1080 بيشتغل بإشارة تقدم الفيديو نفسها (مقاس المشغّل على الجهاز 1280x667 كان بيقفل الجودة عند 480)، وقائمة Quality بتعرض الجودات حتى لو المشغّل ما بلّغش بيها. تشخيص أداء في الإعدادات."
   },
   "windows": {
     "version": "2.2.4",
