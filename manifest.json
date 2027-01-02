@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 22,
-    "versionName": "2.2.8",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.8.apk",
+    "versionCode": 23,
+    "versionName": "2.2.9",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.9.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.8.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.8/Ofuq-v2.2.8.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.9.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.9/Ofuq-v2.2.9.apk"
     ],
-    "sha256": "e6462ed056264c1713625afa3dcab785fc89fd485da2c35ce663163fd0007621",
+    "sha256": "55cf0de2f69da72af3f3d79d01448b9932be9529cbdbeab60abffa064b47c66b",
     "size": 12312974,
-    "notes": "أفق 2.2.8 — إصلاح ثبات الجودة على 480p في كل الفيديوهات: المشغّل كان بيظهر ليوتيوب بحجم صغير بسبب كثافة شاشة الرسيفر فبيحده بـ480. دلوقتي حجم المشغّل ثابت Full HD، واختيار الجودة اليدوي بيتحفظ ويتطلب بإعادة تحميل بنفس مكانك، وقائمة Quality فيها تشخيص: الجودة الفعلية والمتاحة وحجم المشغّل والشبكة."
+    "notes": "أفق 2.2.9 — إصلاح طارئ: 2.2.8 كسرت التشغيل خالص على الرسيفر (حجم مشغّل إجباري وهوية سطح مكتب). رجعنا لطريقة التشغيل اللي كانت شغالة، مع مراقب بيعيد طلب التشغيل تلقائيًا لو الفيديو ما بدأش. قائمة Quality والترجمة زي ما هي."
   },
   "windows": {
     "version": "2.2.4",
