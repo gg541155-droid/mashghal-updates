@@ -125,7 +125,7 @@ h2.row-t{font-size:24px;margin:34px 0 14px}
 <div id="toast"></div>
 <script>
 "use strict";
-var PLATFORM="vidaa", VERSION="2.2.3";
+var PLATFORM="vidaa", VERSION="2.2.4";
 var UPDATE_MANIFEST="https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/manifest.json";
 /* Census + catalogue live beside the update manifest in the same repo:
    catalogue.json (212 sources), videos-index.json, videos-<cat>.json.
@@ -849,6 +849,47 @@ function syncB64ToBytes(str){
     if(bits>=8){out.push((val>>>(bits-8))&0xFF);bits-=8}
   }
   return out;
+}
+/* Short numeric pairing code (2027-01-02): 8 digits grouped
+   1234-5678, PBKDF2-HMAC-SHA256 500k iterations into the same
+   16-byte protocol secret. Weaker than the old 128-bit code —
+   usability trade-off, stated in settings. Old codes still parse. */
+function syncPbkdf2(password,salt,iterations,dkLen){
+  var out=[],block=1;
+  while(out.length<dkLen){
+    var msg=salt.concat([0,0,0,block]);
+    var u=syncHmacSha256(password,msg),t=u.slice();
+    for(var i=1;i<iterations;i++){
+      u=syncHmacSha256(password,u);
+      for(var j=0;j<t.length;j++)t[j]^=u[j];
+    }
+    out=out.concat(t.slice(0,Math.min(32,dkLen-out.length)));
+    block++;
+  }
+  return out;
+}
+function parseNumericCode(str){
+  var t=String(str||"").replace(/[٠-٩]/g,function(c){
+      return String(c.charCodeAt(0)-0x660)})
+    .replace(/[۰-۹]/g,function(c){
+      return String(c.charCodeAt(0)-0x6F0)})
+    .replace(/[\s-]/g,"");
+  return /^\d{8}$/.test(t)?t:null;
+}
+function formatNumericCode(digits){
+  return digits.slice(0,4)+"-"+digits.slice(4);
+}
+function randomNumericCode(){
+  var out="";
+  if(window.crypto&&crypto.getRandomValues){
+    var a=new Uint32Array(8);crypto.getRandomValues(a);
+    for(var i=0;i<8;i++)out+=String(a[i]%10);
+  }else for(var i=0;i<8;i++)out+=String(Math.floor(Math.random()*10));
+  return out;
+}
+function secretFromNumericCode(digits){
+  return syncPbkdf2(syncUtf8Encode(digits),
+    syncUtf8Encode("ofuq-num-v1"),500000,16);
 }
 function syncNamespace(secretHex){
   return "ofuq-"+syncSha256Hex("ofuq-ns-v1:"+secretHex).slice(0,32);
@@ -2328,11 +2369,12 @@ function syncSettingsHtml(){
       'id="b_sync_create">إنشاء كود ربط</button></div>'+
       '<div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">'+
       '<input id="sync_code_input" class="sync-input" dir="ltr" '+
-      'placeholder="OFUQ-XXXX-XXXX-…" autocomplete="off">'+
+      'placeholder="1234-5678" inputmode="numeric" autocomplete="off">'+
       '<button class="btn ghost small" id="b_sync_link">'+
       "ربط بكود موجود</button></div>";
   }else{
-    var code=formatPairCode(syncHexToBytes(secretHex));
+    var code=store.get("docs_sync_code","")||
+      formatPairCode(syncHexToBytes(secretHex));
     var last=+store.get("docs_sync_last",0)||0;
     h+='<div class="sync-code" dir="ltr">'+esc(code)+"</div>"+
       '<div id="syncstatus">'+esc(store.get("docs_sync_status","")||
@@ -2376,16 +2418,49 @@ function bindSyncSettings(){
     });
   var create=$("b_sync_create");
   if(create)create.addEventListener("click",function(){
-    store.set("docs_sync_secret",
-      syncBytesToHex(syncRandomBytes(16)));
-    toast("اتعمل كود الربط — دخّله على جهازك التاني");
-    render();syncNow();
+    toast("جارٍ تجهيز الكود…");
+    setTimeout(function(){
+      var digits=randomNumericCode();
+      store.set("docs_sync_secret",
+        syncBytesToHex(secretFromNumericCode(digits)));
+      store.set("docs_sync_code",formatNumericCode(digits));
+      toast("اتعمل كود الربط — دخّله على جهازك التاني");
+      render();syncNow();
+    },30);
+  });
+  var regen=$("b_sync_regen");
+  if(regen)regen.addEventListener("click",function(){
+    if(!confirm("إنشاء كود جديد؟ الكود القديم هيبطل يشتغل "+
+      "نهائيًا، وباقي الأجهزة لازم تتربط بالكود الجديد."))return;
+    toast("جارٍ إنشاء كود جديد…");
+    syncDeleteCloud().then(function(){setTimeout(function(){
+      var digits=randomNumericCode();
+      store.set("docs_sync_secret",
+        syncBytesToHex(secretFromNumericCode(digits)));
+      store.set("docs_sync_code",formatNumericCode(digits));
+      toast("اتعمل كود جديد — اربط باقي الأجهزة بيه");
+      render();syncNow();
+    },30)});
   });
   var link=$("b_sync_link");
   if(link)link.addEventListener("click",function(){
-    var bytes=parsePairCode($("sync_code_input").value);
+    var input=$("sync_code_input").value;
+    var digits=parseNumericCode(input);
+    if(digits){
+      toast("جارٍ تجهيز الربط…");
+      setTimeout(function(){
+        store.set("docs_sync_secret",
+          syncBytesToHex(secretFromNumericCode(digits)));
+        store.set("docs_sync_code",formatNumericCode(digits));
+        toast("اترابط الجهاز — جارٍ المزامنة");
+        render();syncNow();
+      },30);
+      return;
+    }
+    var bytes=parsePairCode(input);
     if(!bytes){toast("الكود مش صحيح — راجعه وحاول تاني");return}
     store.set("docs_sync_secret",syncBytesToHex(bytes));
+    store.del("docs_sync_code");
     toast("اترابط الجهاز — جارٍ المزامنة");
     render();syncNow();
   });
@@ -2395,7 +2470,7 @@ function bindSyncSettings(){
   if(unlink)unlink.addEventListener("click",function(){
     if(!confirm("فك الربط؟ بياناتك المحلية هتفضل زي ما هي، "+
       "والمزامنة هتقف على الجهاز ده."))return;
-    store.del("docs_sync_secret");store.del("docs_sync_status");
+    store.del("docs_sync_secret");store.del("docs_sync_code");store.del("docs_sync_status");
     toast("اتفك الربط");render();
   });
   var del=$("b_sync_delete");
@@ -2405,7 +2480,7 @@ function bindSyncSettings(){
       "التانية مش هتلاقي حاجة تتزامن معاها."))return;
     syncStatus("جارٍ حذف بيانات السحابة…");
     syncDeleteCloud().then(function(){
-      store.del("docs_sync_secret");store.del("docs_sync_status");
+      store.del("docs_sync_secret");store.del("docs_sync_code");store.del("docs_sync_status");
       store.del("docs_sync_last");
       toast("اتحذفت بيانات السحابة واتفك الربط");render();
     });
