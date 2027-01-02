@@ -125,7 +125,7 @@ h2.row-t{font-size:24px;margin:34px 0 14px}
 <div id="toast"></div>
 <script>
 "use strict";
-var PLATFORM="vidaa", VERSION="2.2.2";
+var PLATFORM="vidaa", VERSION="2.2.3";
 var UPDATE_MANIFEST="https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/manifest.json";
 /* Census + catalogue live beside the update manifest in the same repo:
    catalogue.json (212 sources), videos-index.json, videos-<cat>.json.
@@ -585,7 +585,7 @@ function pickArchiveFile(files,qualityPref){
 function cmpVer(a,b){var x=String(a).split("."),y=String(b).split(".");
   for(var i=0;i<Math.max(x.length,y.length);i++){
     var d=(parseInt(x[i])||0)-(parseInt(y[i])||0);if(d)return d}return 0}
-var FALLBACK_SOURCES={"sources":[{"name":"وثائقيات DW","category":"تشويق وتحقيقات","lang":"en","kind":"yt-playlist","id":"UULFW39zufHfsuGgpLviKh297Q","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UCW39zufHfsuGgpLviKh297Q"},{"name":"الجزيرة الوثائقية","category":"حروب وصراعات","lang":"ar","kind":"yt-playlist","id":"UULF0LSnqrwqtMwl2YwfUpO66g","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UC0LSnqrwqtMwl2YwfUpO66g"},{"name":"CNA Insider","category":"تشويق وتحقيقات","lang":"en","kind":"yt-channel","id":"UC_Lnb8ZHqqgLbp-7hltuT9w","tier":"official","thumb":""},{"name":"ناسا","category":"علوم وفضاء","lang":"en","kind":"yt-channel","id":"UCLA_DiR1FfKNvjuUpBHmylQ","tier":"official","thumb":""},{"name":"وكالة الفضاء الأوروبية","category":"علوم وفضاء","lang":"en","kind":"yt-channel","id":"UCIBaDdAbGlFDeS33shmlD0A","tier":"official","thumb":""},{"name":"BBC Earth","category":"طبيعة","lang":"en","kind":"yt-channel","id":"UCwmZiChSryoWQCZMIQezgTg","tier":"official","thumb":""},{"name":"الشرق الوثائقية","category":"حروب وصراعات","lang":"ar","kind":"yt-playlist","id":"UULFArK7aSQ68vRCiJY2m7spkA","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UCArK7aSQ68vRCiJY2m7spkA"},{"name":"الشرق الوثائقية (قائمة تشغيل)","category":"حروب وصراعات","lang":"ar","kind":"yt-playlist","id":"PLBiOaJKs0fyjNtnG4TxQaO8tYVLol1cwq","tier":"official","thumb":""},{"name":"فرونتلاين PBS","category":"تشويق وتحقيقات","lang":"en","kind":"yt-playlist","id":"UULF3ScyryU9Oy9Wse3a8OAmYQ","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UC3ScyryU9Oy9Wse3a8OAmYQ"},{"name":"وثائقيات القناة الرابعة","category":"تشويق وتحقيقات","lang":"en","kind":"yt-playlist","id":"UULFooTDp-fERMGRHIQ4VL4qlg","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UCooTDp-fERMGRHIQ4VL4qlg"},{"name":"Real Stories","category":"تشويق وتحقيقات","lang":"en","kind":"yt-channel","id":"UCu4XcDBdnZkV6-5z2f16M0g","tier":"licensed","thumb":""},{"name":"وثائقية دي دبليو","category":"تشويق وتحقيقات","lang":"ar","kind":"yt-playlist","id":"UULFET6sWl4Xcu-U8Ka9PJPrwA","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UCET6sWl4Xcu-U8Ka9PJPrwA"},{"name":"متاحف الحرب الإمبراطورية","category":"حروب وصراعات","lang":"en","kind":"yt-playlist","id":"UULF3uAjWoLZ4bSi6qI9SjALxA","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UC3uAjWoLZ4bSi6qI9SjALxA"},{"name":"Journeyman Pictures","category":"تشويق وتحقيقات","lang":"en","kind":"yt-channel","id":"UCM2YmsRUeIbRkqjgNm0eTGQ","tier":"licensed","thumb":""},{"name":"Timeline تاريخ العالم","category":"تاريخ","lang":"en","kind":"yt-channel","id":"UC88lvyJe7aHZmcvzvubDFRg","tier":"licensed","thumb":""},{"name":"نوفا PBS","category":"علوم وفضاء","lang":"en","kind":"yt-channel","id":"UCjHz5SVHeMT0AViCYZvsGDA","tier":"official","thumb":""},{"name":"Free Documentary","category":"طبيعة","lang":"en","kind":"yt-channel","id":"UCijcd0GR0fkxCAZwkiuWqtQ","tier":"licensed","thumb":""},{"name":"Free Documentary - تاريخ","category":"تاريخ","lang":"en","kind":"yt-channel","id":"UCsgPO6cNV0wBG-Og3bUZoFA","tier":"licensed","thumb":""},{"name":"Free Documentary - طبيعة","category":"طبيعة","lang":"en","kind":"yt-channel","id":"UCQtW2oz8ec8pHjjxawujNjg","tier":"licensed","thumb":""},{"name":"ENDEVR","category":"تشويق وتحقيقات","lang":"en","kind":"yt-channel","id":"UCuw0GgMlZlAsWvpI8PgCN8g","tier":"licensed","thumb":""},{"name":"قناة التاريخ","category":"تاريخ","lang":"en","kind":"yt-playlist","id":"UULF9MAhZQQd9egwWCxrwSIsJQ","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UC9MAhZQQd9egwWCxrwSIsJQ"},{"name":"ناشيونال جيوغرافيك أبوظبي","category":"طبيعة","lang":"ar","kind":"yt-playlist","id":"UULFLiTe0aOHShx7hXGyqZ9UIw","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UCLiTe0aOHShx7hXGyqZ9UIw"},{"name":"wocomoTRAVEL","category":"طبيعة","lang":"en","kind":"yt-channel","id":"UCymrhn6xwPcP_9vteK-zBeQ","tier":"licensed","thumb":""},{"name":"SLICE","category":"طبيعة","lang":"en","kind":"yt-channel","id":"UCvziXdVCN7PMdFZEFZ6aEqQ","tier":"licensed","thumb":""},{"name":"SLICE وثائقيات كاملة","category":"تشويق وتحقيقات","lang":"en","kind":"yt-channel","id":"UCGDXj3vSgJ8MCbzbb_C9thA","tier":"licensed","thumb":""},{"name":"Absolute History","category":"تاريخ","lang":"en","kind":"yt-channel","id":"UCr5qeBG9g7bGtMGyHG2GzbQ","tier":"licensed","thumb":""},{"name":"التجربة الأمريكية PBS","category":"تاريخ","lang":"en","kind":"yt-channel","id":"UC5zrlRzhT_cFI9zT6uQSijg","tier":"official","thumb":""},{"name":"أرشيف الحرب العالمية الثانية","category":"حروب وصراعات","lang":"en","kind":"archive-query","id":"collection:wwIIarchive AND mediatype:movies","tier":"archive","thumb":"https://archive.org/services/img/TheLastBomb1945"},{"name":"لماذا نقاتل — Why We Fight","category":"حروب وصراعات","lang":"en","kind":"archive-query","id":"title:(\"Why We Fight\" OR \"Prelude to War\" OR \"The Battle of Britain\" OR \"Divide and Conquer\") AND mediatype:movies","tier":"archive","thumb":"https://archive.org/services/img/PreludeToWar"},{"name":"نشرة القتال — Combat Bulletin","category":"حروب وصراعات","lang":"en","kind":"archive-query","id":"title:(\"Combat Bulletin\") AND mediatype:movies","tier":"archive","thumb":"https://archive.org/services/img/CB-26"},{"name":"أفلام حرب من Prelinger","category":"حروب وصراعات","lang":"en","kind":"archive-query","id":"collection:prelinger AND mediatype:movies AND subject:(war OR military OR army OR navy OR \"World War II\")","tier":"archive","thumb":"https://archive.org/services/img/DDayMinu1945"},{"name":"نشرة يونيفرسال الإخبارية","category":"تاريخ","lang":"en","kind":"archive-query","id":"collection:universal_newsreels AND mediatype:movies","tier":"archive","thumb":"https://archive.org/services/img/1942-01-07_Gen_Adolph_Takes_Over"}]};
+var FALLBACK_SOURCES={"sources":[{"name":"وثائقيات DW","category":"تشويق وتحقيقات","lang":"en","kind":"yt-playlist","id":"UULFW39zufHfsuGgpLviKh297Q","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UCW39zufHfsuGgpLviKh297Q"},{"name":"الجزيرة الوثائقية","category":"حروب وصراعات","lang":"ar","kind":"yt-playlist","id":"UULF0LSnqrwqtMwl2YwfUpO66g","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UC0LSnqrwqtMwl2YwfUpO66g"},{"name":"CNA Insider","category":"تشويق وتحقيقات","lang":"en","kind":"yt-channel","id":"UC_Lnb8ZHqqgLbp-7hltuT9w","tier":"official","thumb":""},{"name":"ناسا","category":"علوم وفضاء","lang":"en","kind":"yt-channel","id":"UCLA_DiR1FfKNvjuUpBHmylQ","tier":"official","thumb":""},{"name":"وكالة الفضاء الأوروبية","category":"علوم وفضاء","lang":"en","kind":"yt-channel","id":"UCIBaDdAbGlFDeS33shmlD0A","tier":"official","thumb":""},{"name":"BBC Earth","category":"طبيعة","lang":"en","kind":"yt-channel","id":"UCwmZiChSryoWQCZMIQezgTg","tier":"official","thumb":""},{"name":"الشرق الوثائقية","category":"حروب وصراعات","lang":"ar","kind":"yt-playlist","id":"UULFArK7aSQ68vRCiJY2m7spkA","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UCArK7aSQ68vRCiJY2m7spkA"},{"name":"الشرق الوثائقية (قائمة تشغيل)","category":"حروب وصراعات","lang":"ar","kind":"yt-playlist","id":"PLBiOaJKs0fyjNtnG4TxQaO8tYVLol1cwq","tier":"official","thumb":""},{"name":"فرونتلاين PBS","category":"تشويق وتحقيقات","lang":"en","kind":"yt-playlist","id":"UULF3ScyryU9Oy9Wse3a8OAmYQ","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UC3ScyryU9Oy9Wse3a8OAmYQ"},{"name":"وثائقيات القناة الرابعة","category":"تشويق وتحقيقات","lang":"en","kind":"yt-playlist","id":"UULFooTDp-fERMGRHIQ4VL4qlg","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UCooTDp-fERMGRHIQ4VL4qlg"},{"name":"Real Stories","category":"تشويق وتحقيقات","lang":"en","kind":"yt-channel","id":"UCu4XcDBdnZkV6-5z2f16M0g","tier":"licensed","thumb":""},{"name":"وثائقية دي دبليو","category":"تشويق وتحقيقات","lang":"ar","kind":"yt-playlist","id":"UULFET6sWl4Xcu-U8Ka9PJPrwA","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UCET6sWl4Xcu-U8Ka9PJPrwA"},{"name":"متاحف الحرب الإمبراطورية","category":"حروب وصراعات","lang":"en","kind":"yt-playlist","id":"UULF3uAjWoLZ4bSi6qI9SjALxA","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UC3uAjWoLZ4bSi6qI9SjALxA"},{"name":"Journeyman Pictures","category":"تشويق وتحقيقات","lang":"en","kind":"yt-channel","id":"UCM2YmsRUeIbRkqjgNm0eTGQ","tier":"licensed","thumb":""},{"name":"Timeline تاريخ العالم","category":"تاريخ","lang":"en","kind":"yt-channel","id":"UC88lvyJe7aHZmcvzvubDFRg","tier":"licensed","thumb":""},{"name":"نوفا PBS","category":"علوم وفضاء","lang":"en","kind":"yt-channel","id":"UCjHz5SVHeMT0AViCYZvsGDA","tier":"official","thumb":""},{"name":"Free Documentary","category":"طبيعة","lang":"en","kind":"yt-channel","id":"UCijcd0GR0fkxCAZwkiuWqtQ","tier":"licensed","thumb":""},{"name":"Free Documentary - تاريخ","category":"تاريخ","lang":"en","kind":"yt-channel","id":"UCsgPO6cNV0wBG-Og3bUZoFA","tier":"licensed","thumb":""},{"name":"Free Documentary - طبيعة","category":"طبيعة","lang":"en","kind":"yt-channel","id":"UCQtW2oz8ec8pHjjxawujNjg","tier":"licensed","thumb":""},{"name":"ENDEVR","category":"تشويق وتحقيقات","lang":"en","kind":"yt-channel","id":"UCuw0GgMlZlAsWvpI8PgCN8g","tier":"licensed","thumb":""},{"name":"قناة التاريخ","category":"تاريخ","lang":"en","kind":"yt-playlist","id":"UULF9MAhZQQd9egwWCxrwSIsJQ","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UC9MAhZQQd9egwWCxrwSIsJQ"},{"name":"ناشيونال جيوغرافيك أبوظبي","category":"طبيعة","lang":"ar","kind":"yt-playlist","id":"UULFLiTe0aOHShx7hXGyqZ9UIw","tier":"official","thumb":"","fb":"https://www.youtube.com/feeds/videos.xml?channel_id=UCLiTe0aOHShx7hXGyqZ9UIw"},{"name":"wocomoTRAVEL","category":"طبيعة","lang":"en","kind":"yt-channel","id":"UCymrhn6xwPcP_9vteK-zBeQ","tier":"licensed","thumb":""},{"name":"SLICE","category":"طبيعة","lang":"en","kind":"yt-channel","id":"UCvziXdVCN7PMdFZEFZ6aEqQ","tier":"licensed","thumb":""},{"name":"SLICE وثائقيات كاملة","category":"تشويق وتحقيقات","lang":"en","kind":"yt-channel","id":"UCGDXj3vSgJ8MCbzbb_C9thA","tier":"licensed","thumb":""},{"name":"Absolute History","category":"تاريخ","lang":"en","kind":"yt-channel","id":"UCr5qeBG9g7bGtMGyHG2GzbQ","tier":"licensed","thumb":""},{"name":"التجربة الأمريكية PBS","category":"تاريخ","lang":"en","kind":"yt-channel","id":"UC5zrlRzhT_cFI9zT6uQSijg","tier":"official","thumb":""}]};
 
 /* ---------- cross-device sync (shared protocol with Android) ----------
    Pairing secret 16 bytes -> base32 code; namespace/keys derived by
@@ -1228,7 +1228,7 @@ function loadCatalogue(){
 
 /* ---------- source episode lists (RSS / archive.org) ---------- */
 function loadEpisodes(src,page,append){
-  var cacheKey="docs_eps:"+src.key;
+  var cacheKey="docs_eps2:"+src.key;
   if(!append){
     var c=store.get(cacheKey,null);
     if(c&&c.items&&c.items.length&&Date.now()-c.ts<TTL){
@@ -1238,13 +1238,7 @@ function loadEpisodes(src,page,append){
   }
   S.epsLoading=true;if(!append){S.eps=[];render()}
   var job;
-  if(src.kind==="archive-query"){
-    job=fetchVia(archiveSearchUrl(src.id,page,50)).then(function(t){
-      var r=archiveToItems(JSON.parse(t),src);
-      return {items:r.items,total:r.total,
-        note:"من أرشيف الإنترنت archive.org — ملفات مباشرة بجودة SD غالبًا، وبيتكمل من مكان ما وقفت."};
-    });
-  }else if(censusReady()&&CENSUS.channels.indexOf(src.name)>=0){
+  if(censusReady()&&CENSUS.channels.indexOf(src.name)>=0){
     /* Audited census first (SA-checked full films/episodes with
        metadata); live RSS only when channel not in census. The
        RSS-only path failed on the receiver box. */
@@ -1260,23 +1254,11 @@ function loadEpisodes(src,page,append){
       if(!items.length)throw new Error("not in census");
       return {items:items,total:items.length,
         note:"كل الأفلام والحلقات الوثائقية الكاملة من «"+src.name+"» في مكتبة أفق المدققة ("+items.length+"). التشغيل من مشغّل يوتيوب الرسمي."};
-    }).catch(function(){
-      return fetchVia(rssUrl(src)).then(parseRSS).then(function(entries){
-        var r=rssToItems(entries,src);
-        return {items:r.items,total:r.items.length,
-          note:"أحدث الفيديوهات الطويلة من المصدر الرسمي (آخر 15 من خلاصة يوتيوب، والشورتس متشالة)."}});
     });
   }else{
-    job=fetchVia(rssUrl(src)).then(parseRSS).then(function(entries){
-      var r=rssToItems(entries,src),fb=rssFallback(src);
-      if(!r.items.length&&fb)
-        return fetchVia(fb).then(parseRSS).then(function(e2){
-          return rssToItems(e2,src)});
-      return r;
-    }).then(function(r){
-      return {items:r.items,total:r.items.length,
-        note:"أحدث الفيديوهات الطويلة من المصدر الرسمي (آخر 15 من خلاصة يوتيوب، والشورتس متشالة). التشغيل من مشغّل يوتيوب الرسمي."};
-    });
+    /* Census only (2027-01-02): no live RSS — it leaked unfiltered
+       programs/series. Source not in audited census shows empty. */
+    job=Promise.reject(new Error("not in census"));
   }
   job.then(function(r){
     S.epsLoading=false;
@@ -1759,7 +1741,7 @@ function renderSearch(m){
     return normText(s.name+" "+s.category).indexOf(q)>=0});
   var eps=[],seen={};
   try{Object.keys(localStorage).forEach(function(k){
-    if(k.indexOf("docs_eps:")!==0)return;
+    if(k.indexOf("docs_eps2:")!==0)return;
     (store.get(k,{items:[]}).items||[]).forEach(function(it){
       if(seen[it.key])return;
       if(normText(it.title+" "+it.srcName).indexOf(q)>=0){
@@ -1938,7 +1920,7 @@ function renderSettings(m){
   $("b_update").addEventListener("click",function(){checkUpdate(true)});
   $("b_refresh").addEventListener("click",function(){
     try{Object.keys(localStorage).forEach(function(k){
-      if(k.indexOf("docs_eps:")===0||k==="docs_catalogue"||
+      if(k.indexOf("docs_eps2:")===0||k==="docs_catalogue"||
          k==="docs_census_index")localStorage.removeItem(k)})}catch(e){}
     CENSUS={state:"idle",channels:[],cats:{},total:0,generated:"",note:""};
     SERIES={state:"idle",list:[]};

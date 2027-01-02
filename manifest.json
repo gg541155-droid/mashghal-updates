@@ -1,24 +1,24 @@
 {
   "android": {
-    "versionCode": 17,
-    "versionName": "2.2.3",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.3/Ofuq-v2.2.3.apk",
-    "sha256": "96afc2af2754d8b723e2a7fc37669366766adddc880da0974ddd5e780613adf6",
+    "versionCode": 18,
+    "versionName": "2.2.4",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.4/Ofuq-v2.2.4.apk",
+    "sha256": "21daf5cafc4b53411a35722ab08fe9dc88be6a5a96f3175021d707401edbd023",
     "size": 3956729,
-    "notes": "أفق 2.2.3 — حذف كل قنوات الميادين وكل فيديوهاتها من البرنامج والكتالوج بطلبك، واستبعادها نهائيًا من التجديد اليومي."
+    "notes": "أفق — مراجعة فيديو فيديو بطلبك: شيلنا كل غير الوثائقي (مسلسلات وبرامج وترفيه وتجميعات) وكل فيديو جودته تحت 720، وقفلنا الخلاصات الحية غير المفصولة من صفحات المصادر. الكتالوج بقى 20,480 وثائقي بجودة مثبتة 720 فأعلى."
   },
   "windows": {
-    "version": "2.2.2",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.3/Ofuq-Windows-v2.2.2.zip",
-    "sha256": "821b11b0ad848acd059cd22fd73063925d8883ec497d7d20686295fc19a5e02d",
-    "size": 109403544,
-    "notes": "أفق 2.2.2 — حذف كل قنوات الميادين وكل فيديوهاتها من البرنامج والكتالوج بطلبك، واستبعادها نهائيًا من التجديد اليومي."
+    "version": "2.2.3",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.4/Ofuq-Windows-v2.2.3.zip",
+    "sha256": "949e1ff2ce6b49edce68e50be49aef45f492bb7e98c4e009a88d121a943745a6",
+    "size": 109402987,
+    "notes": "أفق — مراجعة فيديو فيديو بطلبك: شيلنا كل غير الوثائقي (مسلسلات وبرامج وترفيه وتجميعات) وكل فيديو جودته تحت 720، وقفلنا الخلاصات الحية غير المفصولة من صفحات المصادر. الكتالوج بقى 20,480 وثائقي بجودة مثبتة 720 فأعلى."
   },
   "vidaa": {
-    "version": "2.2.2",
-    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.3/ofuq-vidaa-v2.2.2.zip",
-    "sha256": "cb35590e84df4cf52eec2738052b93ad833911a82011d683a6ac31c6a386d1f7",
-    "size": 53713,
-    "notes": "أفق 2.2.2 — حذف كل قنوات الميادين وكل فيديوهاتها من البرنامج والكتالوج بطلبك، واستبعادها نهائيًا من التجديد اليومي."
+    "version": "2.2.3",
+    "url": "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.4/ofuq-vidaa-v2.2.3.zip",
+    "sha256": "030900be455e0f218ff3fbf4eb04dff1e99f67e86aea3137ffa02edfc0cbd239",
+    "size": 53161,
+    "notes": "أفق — مراجعة فيديو فيديو بطلبك: شيلنا كل غير الوثائقي (مسلسلات وبرامج وترفيه وتجميعات) وكل فيديو جودته تحت 720، وقفلنا الخلاصات الحية غير المفصولة من صفحات المصادر. الكتالوج بقى 20,480 وثائقي بجودة مثبتة 720 فأعلى."
   }
 }
