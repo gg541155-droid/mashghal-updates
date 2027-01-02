@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 19,
-    "versionName": "2.2.5",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.5.apk",
+    "versionCode": 20,
+    "versionName": "2.2.6",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.6.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.5.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.5/Ofuq-v2.2.5.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.6.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.6/Ofuq-v2.2.6.apk"
     ],
-    "sha256": "2bac4ba7741bb9779badce5e06ea81f1ffb0969d4856e978073b0a087aeb0570",
-    "size": 3960825,
-    "notes": "أفق 2.2.5 — إصلاح اتصال الرسيفر: شهادات الأمان المضمّنة كانت بتفشل في التحميل على أندرويد 7 فكل الاتصال الآمن كان بيقع (كتالوج ومزامنة وصور وتحديث). دلوقتي شهادات مضمّنة + شهادات الجهاز وTLS 1.2، وتنزيل التحديث من مرايا متعددة مع سبب واضح لو وقف. أزرار تحكم كاملة بالريموت في المشغّل (إيقاف وتقديم وترجيع ومن البداية) واختيار أكمل/من البداية. كود مزامنة رقمي قصير 8 أرقام مع زر إنشاء كود جديد يلغي القديم. وفحص اتصال في الإعدادات."
+    "sha256": "7be5ac189f58678b5d6e5f552da97931cd20ed32718464a84ef27bf8e23c5291",
+    "size": 12300686,
+    "notes": "أفق 2.2.6 — إصلاح مزامنة الرسيفر: محرك اتصال آمن حديث مضمّن (Conscrypt) عشان أندرويد 7 يكمل مصافحة خادم المزامنة. شيل الشريط العلوي من واجهة التلفزيون والبحث بقى في القائمة الجانبية. مشغّل: شريط تحكم إنجليزي من الشمال لليمين بيختفي بعد 5 ثواني، شريط تقدم ومدة شغالين، وزر الجودة بيعرض الجودة الفعلية الشغالة وبيطلب أعلى جودة متاحة للشاشة."
   },
   "windows": {
     "version": "2.2.4",
