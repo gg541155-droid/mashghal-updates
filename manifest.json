@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 28,
-    "versionName": "2.2.14",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.14.apk",
+    "versionCode": 29,
+    "versionName": "2.2.15",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.15.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.14.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.14/Ofuq-v2.2.14.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.15.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.15/Ofuq-v2.2.15.apk"
     ],
-    "sha256": "a21cfff391953883b4bcb0cf33cfd456c320e35b950592a3b850fa0d3e757cd8",
+    "sha256": "b543527b425fe9c603c1e58f4f1f4dbed36914bcf33d6fe27573de0c8d7d66f7",
     "size": 12321166,
-    "notes": "أفق 2.2.14 — قياس سرعة حقيقي في الإعدادات (فحص الاتصال والسرعة): 3 مصادر × قياسين بعينات طويلة والوسيط، مع سرعة رابط الواي فاي وقوة الإشارة أو الإيثرنت، وزر قياس تاني. القياس القديم أثناء التشغيل اتشال لأنه كان بيقيس ملف 16KB فطلع 0.2 Mbps غلط. زر YouTube زي ما هو."
+    "notes": "أفق 2.2.15 — تجربة رأي كلود في سقف 480: مشغّل ملء شاشة عادي من غير تكبير/تصغير، تسريع عتاد، Referer صحيح باسم التطبيق، وهوية Android TV تجريبية مع رجوع تلقائي للهوية الافتراضية لو التشغيل وقف. تشخيص الجودة بيبين إصدار Chromium ودعم AVC/VP9، والجودة الفعلية موسومة تقدير. زر YouTube زي ما هو."
   },
   "windows": {
     "version": "2.2.4",
