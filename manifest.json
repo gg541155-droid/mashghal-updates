@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 23,
-    "versionName": "2.2.9",
-    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.9.apk",
+    "versionCode": 24,
+    "versionName": "2.2.10",
+    "url": "https://cdn.jsdelivr.net/gh/gg541155-droid/mashghal-updates@main/Ofuq-v2.2.10.apk",
     "mirrors": [
-      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.9.apk",
-      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.9/Ofuq-v2.2.9.apk"
+      "https://raw.githubusercontent.com/gg541155-droid/mashghal-updates/main/Ofuq-v2.2.10.apk",
+      "https://github.com/gg541155-droid/mashghal-updates/releases/download/v2.2.10/Ofuq-v2.2.10.apk"
     ],
-    "sha256": "55cf0de2f69da72af3f3d79d01448b9932be9529cbdbeab60abffa064b47c66b",
+    "sha256": "9fed929fb85a7b8a28c2a60776cf28a52f3cb00ff48e91cfcf6c11b003633dd6",
     "size": 12312974,
-    "notes": "أفق 2.2.9 — إصلاح طارئ: 2.2.8 كسرت التشغيل خالص على الرسيفر (حجم مشغّل إجباري وهوية سطح مكتب). رجعنا لطريقة التشغيل اللي كانت شغالة، مع مراقب بيعيد طلب التشغيل تلقائيًا لو الفيديو ما بدأش. قائمة Quality والترجمة زي ما هي."
+    "notes": "أفق 2.2.10 — رفع جودة آمن: الفيديو يبدأ بالطريقة الشغالة، وبعد ما يشتغل المشغّل بيكبر قدام يوتيوب لـ1920x1080 متصغر على الشاشة عشان يكسر سقف 480، من غير تغيير هوية المتصفح. لو التشغيل وقف بيرجع تلقائيًا للوضع الشغال ومبيكررش المحاولة. تخفيف البرنامج على الرسيفر: كروت أقل في الصف وصور بحجم الكارت وكاش لقوائم الرئيسية. صف «4K — أعلى جودة» في الرئيسية (جودة 2160 مثبتة، العربي أولًا)."
   },
   "windows": {
     "version": "2.2.4",
